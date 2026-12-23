@@ -1,0 +1,47 @@
+{
+  "groups": 734,
+  "items": 4036,
+  "hall_floor": 118,
+  "methods": {
+    "shipped": {
+      "items": 4036,
+      "missing": 449,
+      "assigned": 3587,
+      "first_char": 2027,
+      "non_word_initial": 917,
+      "tier_sum": 2759,
+      "collisions": 224,
+      "mean_tier": 0.7691664343462503
+    },
+    "greedy": {
+      "items": 4036,
+      "missing": 157,
+      "assigned": 3879,
+      "first_char": 2633,
+      "non_word_initial": 636,
+      "tier_sum": 2000,
+      "collisions": 0,
+      "mean_tier": 0.5155968032998195
+    },
+    "first_letter_then_scan": {
+      "items": 4036,
+      "missing": 158,
+      "assigned": 3878,
+      "first_char": 2837,
+      "non_word_initial": 563,
+      "tier_sum": 1757,
+      "collisions": 0,
+      "mean_tier": 0.45306859205776173
+    },
+    "keyfloor": {
+      "items": 4036,
+      "missing": 118,
+      "assigned": 3918,
+      "first_char": 2804,
+      "non_word_initial": 482,
+      "tier_sum": 1680,
+      "collisions": 0,
+      "mean_tier": 0.42879019908116384
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Ex&pand
+Colla&pse
+Switch &to
+&Restart
+&End task
+Resource &values
+Provide feed&back
+Efficiency &mode
+&Debug

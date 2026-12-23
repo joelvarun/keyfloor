@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keyfloor"
+version = "1.0.0"
+description = "Provably optimal access key assignment for menus"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Joshua Nishanth Tarun A" }]
+dependencies = []
+
+[project.optional-dependencies]
+bench = ["matplotlib>=3.7", "numpy>=1.24", "scipy>=1.10", "pytest>=7.4"]
+
+[project.scripts]
+keyfloor = "keyfloor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["keyfloor*"]
